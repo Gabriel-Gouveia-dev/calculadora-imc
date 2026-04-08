@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário Moderno</title>
+
+  <!-- NÃO ALTERADO -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Calcule Seu IMC</h1>
+    <p>Preencha seus dados abaixo</p>
+
+    <!-- 🔧 ID ajustado para bater com o JS -->
+    <form id="formulario">
+        
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" placeholder="Digite Seu Nome:">
+      <div class="error-text"></div>
+
+      <label for="Altura">Altura</label>
+      <!-- 🔧 tipo corrigido -->
+      <input type="number" step="0.01" id="altura" placeholder="Digite Sua Altura (ex: 1.75)">
+      <div class="error-text"></div>
+
+      <label for="Peso">Peso</label>
+      <!-- 🔧 tipo corrigido -->
+      <input type="number" step="0.1" id="peso" placeholder="Digite Seu Peso (ex: 70)">
+      <div class="error-text"></div>
+
+      <button type="submit">Calcular</button>
+    
+    </form>
+
+    <!-- 🔥 resultado do IMC -->
+    <p id="resultado"></p>
+
+    <h3>Histórico</h3>
+<ul id="historico"></ul>
+
+<div style="margin-top: 10px;">
+  <button id="limpar">Limpar Histórico</button>
+  <button id="exportarCSV">Exportar CSV</button>
+  <button id="exportarPDF">Exportar PDF</button>
+</div>
+
+<canvas id="graficoIMC"></canvas>
+
+<!-- Bibliotecas -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- Biblioteca do gráfico -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  </div>
+
+  <!-- NÃO ALTERADO -->
+  <script src="JS/main.js"></script>
+
+</body>
+</html>
